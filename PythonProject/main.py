@@ -1,7 +1,9 @@
-#Exercise 1 -Rectangel Area calc
+# Exercixe 2 - Shopping Cart Program
 
-length = float(input("Enter the length : "))
-width = float(input("Enter the width : "))
-area=length*width
+item =input ("What  would you like?")
+price=float(input("What is the price ? : "))
+quantity=int(input("How many items would you like? "))
+total=price*quantity
 
-print(f"Area of the rectangle is {area}cm")
+print(f"you have bought : {quantity} x {item}/s")
+print(f" your total is {total}")
